@@ -2,3 +2,4 @@ blogdown/
 public/
 .Rhistory
 .Rproj.user
+.DS_Store
